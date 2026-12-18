@@ -1,0 +1,17 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Kaggle credentials (never commit API tokens)
+.kaggle/
+kaggle.json
+access_token
+
+# Local data and model artefacts (download separately; respect dataset terms)
+data/
+*.csv
+*.joblib
+*.pkl
